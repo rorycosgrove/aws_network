@@ -1,0 +1,9 @@
+project_name                  = "aws-network"
+eu_west_1_vpc_cidr           = "10.20.0.0/16"
+eu_west_1_private_subnet_cidrs = ["10.20.1.0/24", "10.20.2.0/24"]
+eu__vpc_cidr           = "10.21.0.0/16"
+route53_private_zone_name    = "prod.internal"
+
+tags = {
+  Owner = "platform-team"
+}
